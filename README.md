@@ -44,3 +44,8 @@ is half a decibel, maximum `0xBF`. With `-DTRACE=1` it plays on its own 3 second
 
 The register values for the display (GC9A01) and the audio codec (ES8311) come from
 Espressif's drivers, esp-bsp, Apache 2.0 license.
+
+## License
+
+MIT, see [LICENSE](LICENSE). The register values taken from Espressif's drivers remain under
+the Apache 2.0 license.
